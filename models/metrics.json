@@ -1,0 +1,21 @@
+{
+  "prophet": {
+    "mae": 233.77,
+    "rmse": 293.43
+  },
+  "lightgbm": {
+    "mae": 231.02,
+    "rmse": 286.37
+  },
+  "feature_cols": [
+    "hour",
+    "day_of_week",
+    "month",
+    "day_of_year",
+    "is_weekend",
+    "wind_mw",
+    "lag_24h",
+    "lag_168h",
+    "rolling_mean_24h"
+  ]
+}
